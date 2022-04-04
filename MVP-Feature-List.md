@@ -30,14 +30,13 @@
 * (bonus) auto recommend/similiar hikes collections
 * (bonus) add option to rate and review hikes
 
-## 5. Reviews (text/comment)
+## 5. Rating/Reviews (text/comment)
 * optional for users
-* users can edit and delete their own reviews
-
-## 6. Rating (stars)
-* required
-* users can edit and delete their own ratings
-
+* rating = star, reivews = text
+* users can add/edit/delete their own ratings/reviews
+* (bonus) like reviews
+* (bonus) comments on reivews
+* (bonus) dates hiked
 
 # Bonus Features:
 
