@@ -7,7 +7,7 @@
 * Logged in users are directed to their profile page which displays their hikes.
 * Logged out users are directed to a page displaying several recent hikes.
 
-# 2. Hosting on Heroku
+## 2. Hosting on Heroku
 
 ## 3. Hikes
 * Logged in users can post hikes.
@@ -33,14 +33,14 @@
 
 # Bonus Features:
 
-# 9. Browse
+## 9. Browse
 * location / country
 * difficulty
 * rating
 * views
 * Tags
 
-# 10. Community (Social)
+## 10. Community (Social)
 * meet up for hiking
 * hiking groups
 * social forums/ discussion
