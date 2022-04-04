@@ -17,7 +17,6 @@
 * Logged in users can edit/update and delete their own hikes
 * All users can view the most recent hikes
 * each hike have their own page
-* fetch local weather data with API per hike location
 
 
 ## 4. Collection of Hikes
@@ -40,6 +39,11 @@
 * (bonus) comments on reivews
 * (bonus) dates hiked
 
+## 6. Search Bar / or tags
+* search by name
+* search by location
+* search with filters
+
 # Bonus Features:
 
 ## Browse
@@ -57,9 +61,7 @@
 ### Minimum requirement checklist for your group project:
 1. 2 full CRUD features
 2. At least 2 fetch calls and associated DOM manipulations
-> 1. local weather
-> 2. google map - maybe user can pin it?
-> 3. use hike API to seed database
+> 3. use hike API to seed database - 40-50 tops
 3. Appropriate styling
 4. Appropriate error handling
 5. Minimize bugs as much as possible
