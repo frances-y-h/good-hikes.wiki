@@ -1,6 +1,6 @@
 # Main Features:
 
-## 1. User: New account creation, log in/out, guest/demo login
+## 1. User: new account creation, log in/out, guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (can only look at hikes and reviews).
