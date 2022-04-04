@@ -1,4 +1,6 @@
-# 1. New account creation, log in, log out, and guest/demo login
+# Main Features:
+
+## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (can only look at hikes and reviews).
@@ -7,38 +9,38 @@
 
 # 2. Hosting on Heroku
 
-# 3. Hikes
+## 3. Hikes
 * Logged in users can post hikes.
 * Logged in users can edit and delete their own hikes
 * All users can view the most recent hikes
 
-# 4. Collection of Hikes
+## 4. Collection of Hikes
 * Want to hike/planned hikes (upcoming hikes)/Hiked
 * Users can create their own collection of hikes
 * (bonus) auto recommend collections
 
-# 5. Reviews (text/comment)
+## 5. Reviews (text/comment)
 * optional for users
 * users can edit and delete their own reviews
 
-# 6. Rating (stars)
+## 6. Rating (stars)
 * required
 * users can edit and delete their own ratings
 
-# 7. User
+## 7. User
 
-# 8. Making friends
+## 8. Making friends
 
-# BONUS Features:
+# Bonus Features:
 
-# 9. Browse function
+# 9. Browse
 * location / country
 * difficulty
 * rating
 * views
 * Tags
 
-# 10. All the social stuff
+# 10. Community (Social)
 * meet up for hiking
-* communities
+* hiking groups
 * social forums/ discussion
