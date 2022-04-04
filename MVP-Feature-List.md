@@ -58,6 +58,7 @@
 2. At least 2 fetch calls and associated DOM manipulations
 > 1. local weather
 > 2. google map - maybe user can pin it?
+> 3. use hike API to seed database
 3. Appropriate styling
 4. Appropriate error handling
 5. Minimize bugs as much as possible
