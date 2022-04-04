@@ -29,14 +29,16 @@
 
 # 8. Making friends
 
-# 9. (bonus) Browse function
+# BONUS Features:
+
+# 9. Browse function
 * location / country
 * difficulty
 * rating
 * views
 * Tags
 
-# 10. (bonus) All the social stuff
+# 10. All the social stuff
 * meet up for hiking
 * communities
 * social forums/ discussion
