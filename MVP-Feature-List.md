@@ -44,3 +44,10 @@
 * meet up for hiking
 * hiking groups
 * social forums/ discussion
+
+### Minimum requirement checklist for your group project:
+1. 2 full CRUD features
+2. At least 2 fetch calls and associated DOM manipulations
+3. Appropriate styling
+4. Appropriate error handling
+5. Minimize bugs as much as possible
