@@ -19,6 +19,7 @@
 * each hike have their own page
 * fetch local weather data with API per hike location
 
+
 ## 4. Collection of Hikes
 * Personalize list of hikes
 * 3 Defaults
