@@ -58,6 +58,10 @@
 * hiking groups 
 * planning meet up for hiking
 
+## External APIs
+* Local Weather
+* Google Map integration
+
 ### Minimum requirement checklist for your group project:
 1. 2 full CRUD features
 2. At least 2 fetch calls and associated DOM manipulations
