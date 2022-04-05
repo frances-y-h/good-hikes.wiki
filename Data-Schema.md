@@ -83,6 +83,7 @@ Ref: "Hikes"."id" < "JoinHikeTags"."hikeId"
 ```
 table Reviews {
   id serial [pk]
+  userId integer [not null]
   hikeId integer [not null]
   rating integer
   title varcharacter
