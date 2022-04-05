@@ -1,6 +1,3 @@
-
-
-
 table Users {
   id serial [pk]
   username varcharacter [not null, unique]
@@ -13,7 +10,8 @@ table JoinFriends {
   userId integer [not null]
   friendId integer [not null]
 }
-
+Ref: "Users"."id" < "JoinFriends"."userId"
+Ref: "Users"."id" < "JoinFriends"."friendId"
 
 table Difficulties {
   id serial [pk]
@@ -34,6 +32,7 @@ table Tags {
   id serial [pk]
   name varcharacter
 }
+Ref: "Tags"."id" < "JoinHikeTags"."tagId"
 
 table Hikes {
   id serial [pk]
@@ -43,24 +42,32 @@ table Hikes {
   elevation integer
   difficultyId integer
 }
+Ref: "Hikes"."cityId" < "Cities"."id"
+Ref: "Hikes"."stateId" < "States"."id"
+Ref: "Hikes"."difficultyId" < "Difficulties"."id"
+
 
 table Collections {
   id serial [pk]
   userId integer
   name varcharacter
 }
+Ref: "Users"."id" < "Collections"."userId"
 
 table JoinHikeCollections {
   id serial [pk]
   hikeId integer
   collectionId integer
 }
+Ref: "Hikes"."id" < "JoinHikeCollections"."hikeId"
+Ref: "Collections"."id" < "JoinHikeCollections"."collectionId"
 
 table JoinHikeTags {
   id serial [pk]
   hikeId integer
   tagId integer
 }
+Ref: "Hikes"."id" < "JoinHikeTags"."hikeId"
 
 table Reviews {
   id serial [pk]
@@ -70,37 +77,12 @@ table Reviews {
   comment text
   dateHike dateonly
 }
+Ref: "Hikes"."id" < "Reviews"."hikeId"
 
 table JoinReviewLikes {
   id serial [pk]
   reviewId integer
   userId integer
 }
-
-
-Ref: "Hikes"."cityId" < "Cities"."id"
-
-Ref: "Hikes"."stateId" < "States"."id"
-
-Ref: "Hikes"."difficultyId" < "Difficulties"."id"
-
-
-Ref: "Hikes"."id" < "JoinHikeTags"."hikeId"
-
-Ref: "Tags"."id" < "JoinHikeTags"."tagId"
-
-Ref: "Hikes"."id" < "Reviews"."hikeId"
-
 Ref: "Reviews"."id" < "JoinReviewLikes"."reviewId"
-
 Ref: "Users"."id" < "JoinReviewLikes"."userId"
-
-Ref: "Users"."id" < "Collections"."userId"
-
-Ref: "Hikes"."id" < "JoinHikeCollections"."hikeId"
-
-Ref: "Collections"."id" < "JoinHikeCollections"."collectionId"
-
-Ref: "Users"."id" < "JoinFriends"."userId"
-
-Ref: "Users"."id" < "JoinFriends"."friendId"
