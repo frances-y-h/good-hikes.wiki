@@ -33,16 +33,16 @@
 
 ## 5. Rating/Reviews (text/comment)
 * optional for users
-* rating = star, reivews = text
+* rating = star, reviews = text
 * users can add/edit/delete their own ratings/reviews
 * (bonus) like reviews
-* (bonus) comments on reivews
+* (bonus) comments on reviews
 * (bonus) dates hiked
 
 ## 6. Search Bar / or tags
-* search by name
-* search by location
-* search with filters
+* search by name, location or other hike data column
+* Search based off a string query
+* Add filter toggles to limit search - filter based on hike data column
 
 # Bonus Features:
 
