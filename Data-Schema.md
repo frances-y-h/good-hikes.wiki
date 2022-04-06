@@ -1,4 +1,6 @@
-![Screen Shot 2022-04-04 at 4 56 09 PM](https://user-images.githubusercontent.com/97005157/161652814-8cd3e1f5-5cce-4c0e-97ce-2af564fb8a5d.png)
+
+![Screen Shot 2022-04-06 at 3 42 36 PM](https://user-images.githubusercontent.com/97005157/162084753-074d520d-b35b-4624-b5f8-13193fc0e808.png)
+
 
 ```
 table Users {
@@ -8,15 +10,7 @@ table Users {
   email varcharacter [not null, unique]
 }
 ```
-```
-table JoinFriends {
-  id serial [pk]
-  userId integer [not null]
-  friendId integer [not null]
-}
-Ref: "Users"."id" < "JoinFriends"."userId"
-Ref: "Users"."id" < "JoinFriends"."friendId"
-```
+
 ```
 table Difficulties {
   id serial [pk]
@@ -43,17 +37,31 @@ table Tags {
 Ref: "Tags"."id" < "JoinHikeTags"."tagId"
 ```
 ```
+table RouteTypes {
+  id serial [pk]
+  name varcharacter
+}
+```
+```
 table Hikes {
   id serial [pk]
-  userId integer
   cityId integer
   stateId integer
-  elevation integer
+  name varcharacter [not null]
+  length numeric
+  elevationChange integer
   difficultyId integer
+  parking boolean
+  restrooms boolean
+  paved boolean
+  routeTypeId integer
+  dogFriendly boolean
 }
 Ref: "Hikes"."cityId" < "Cities"."id"
 Ref: "Hikes"."stateId" < "States"."id"
 Ref: "Hikes"."difficultyId" < "Difficulties"."id"
+Ref: "Hikes"."id" < "Reviews"."hikeId"
+Ref: "Hikes"."routeTypeId" < "RouteTypes"."id"
 ```
 ```
 table Collections {
@@ -61,6 +69,7 @@ table Collections {
   userId integer
   name varcharacter
 }
+Ref: "Collections"."id" < "JoinHikeCollections"."collectionId"
 Ref: "Users"."id" < "Collections"."userId"
 ```
 ```
@@ -70,7 +79,6 @@ table JoinHikeCollections {
   collectionId integer
 }
 Ref: "Hikes"."id" < "JoinHikeCollections"."hikeId"
-Ref: "Collections"."id" < "JoinHikeCollections"."collectionId"
 ```
 ```
 table JoinHikeTags {
@@ -90,14 +98,5 @@ table Reviews {
   comment text
   dateHike dateonly
 }
-Ref: "Hikes"."id" < "Reviews"."hikeId"
-```
-```
-table JoinReviewLikes {
-  id serial [pk]
-  reviewId integer
-  userId integer
-}
-Ref: "Reviews"."id" < "JoinReviewLikes"."reviewId"
-Ref: "Users"."id" < "JoinReviewLikes"."userId"
+Ref: "Reviews"."userId" < "Users"."id"
 ```
