@@ -12,14 +12,7 @@
 
 ## 2. Hosting on Heroku
 
-## 3. Hikes
-* Logged in users can post hikes.
-* Logged in users can edit/update and delete their own hikes
-* All users can view the most recent hikes
-* each hike have their own page
-
-
-## 4. Collection of Hikes
+## 3. Collection of Hikes
 * Personalize list of hikes
 * 3 Defaults
 > 1. Want to hike
@@ -31,7 +24,7 @@
 * (bonus) auto recommend/similiar hikes collections
 * (bonus) add option to rate and review hikes
 
-## 5. Rating/Reviews (text/comment)
+## 4. Rating/Reviews (text/comment)
 * optional for users
 * rating = star, reviews = text
 * users can add/edit/delete their own ratings/reviews
@@ -39,12 +32,12 @@
 * (bonus) comments on reviews
 * (bonus) dates hiked
 
-## 6. Search Bar / or tags
+## 5. Search Bar / or tags
 * search by name, location or other hike data column
 * Search based off a string query
 * Add filter toggles to limit search - filter based on hike data column
 
-## 7. Production README
+## 6. Production README
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
@@ -73,6 +66,14 @@
 ## External APIs
 * Local Weather
 * Google Map integration
+
+# Deprecated Features
+## x. Hikes
+* Logged in users can post hikes.
+* Logged in users can edit/update and delete their own hikes
+* All users can view the most recent hikes
+* each hike have their own page
+
 
 ### Minimum requirement checklist for your group project:
 1. 2 full CRUD features
