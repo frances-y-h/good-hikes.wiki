@@ -4,10 +4,10 @@
 
 ### Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form, so that I can view hikes.
-> * So that I can create collections of hikes, and write reviews/comments on hikes.
+* So that I can create collections of hikes, and write reviews/comments on hikes.
 
 ## Acceptance Criteria
-> * Accept
+* Accept
 
 * When I'm on the /signup page:
 I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
