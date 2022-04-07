@@ -1,8 +1,8 @@
 # Good Hikes User Stories
 
 * At the top right of the page (inside the nav bar), there should be a div containing:
-&ensp; * As an unregistered and unauthorized user: a Log In button, and a Register button.
-&ensp; * As a registered and authorized user: The username displayed, and a Log Out button.
+    - As an unregistered and unauthorized user: a Log In button, and a Register button.
+    - As a registered and authorized user: The username displayed, and a Log Out button.
 
 ## Users
 
@@ -12,7 +12,7 @@
 
 ### Acceptance Criteria
 * When I'm on the /signup page:
-> > * I would like to be able to enter my email, username, and preferred password and confirmation password on a clearly laid out form.
+> * I would like to be able to enter my email, username, and preferred password and confirmation password on a clearly laid out form.
 > * There should be a form with email, username, password, and confirmed password field.
 > * The form should clearly indicate what information is required, and any password requirements.
 > * There should be buttons saying "sign up" and "cancel" at the bottom of the form.
