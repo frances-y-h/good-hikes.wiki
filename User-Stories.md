@@ -67,6 +67,62 @@ Acceptance Criteria
 # Reviews
 
 # Collections
+### Get
+As a registered user, I want to be able to access my collections when I go to "My Hikes" page.
+* on the "My Hikes" page, the left side bar shows my collections, starting from the default:
+
+> Collections [Edit]
+> All (5)
+> Want to hike (0)
+> Planneed hikes (upcoming hikes) (0)
+> Hiked (0)
+> ----
+> My Collections
+> More customer collections (0)
+> Button to add collections
+
+* on the center of the screen, it shows my recently added/edit hikes, also pointing out which collections they are in
+* clicking on the collections, it will take me to a page with hikes saved under the collections. I can save the same hike in multiple Collection.
+
+### Add
+* When I click on the button to add collection, a small div saying "Add a collection [input field] [Add]" shows up without needing to refresh the page.
+* I can type in less than 50 characters for the collection name.
+* after I successfully created a collection, the "My collections" updates without needing to refresh page.
+* if I accidentally typed in a duplicate name, an alert pops up and says "Collection could not be created. Collection name is either invalid or duplicate".
+
+### Update
+* in order to updated the name of my collections, there is a button next to "Collections"
+* After I clicked on the button "Edit", I'll been taken to a page showing all my customer collection names, with [Edit][Delete] button
+* If I click on the [Edit] button, the field becomes an input field pre-populated with the information. [Edit] Button is changed to [Update], and [cancel] showed up. [Delete] button is still there.
+* After I pressed the [update] button, the information updated without needing to refresh page.
+* If I enter empty string/ duplicate/ or more than 50 characters, I get an alert message.
+
+### Delete
+* when I am in the "Edit my collections" page, I can click the [delete] button right next to the name of the collection I want to delete.
+* If there are hikes saved under the collection, I will get an alert message making sure I want to delete it.
+* after clicking [delete], the collection is going without refreshing the page.
+
+
+## CRUD for hikes in collections
+* after I go into any of my collections page, I can see the list of hikes I've added to the collection.
+
+### Add
+* to Add a hike to any of the collections, I have to be at the Hike page. If I am logged in, I can see "Want to Hike". It is a dropdown menu with multiple check boxes of list of collections, both default and custom, that I can add to.
+* After clicking on the collection I want to add to and click [Add], a small line of word saying "added to xxx collection" appeared under the dropdown menu.
+
+
+### Update
+* to update the hikes in collections, I need to go to "My Hikes" page, go to the specific collection page, so you can see the hikes listed under.
+* In the table hikes, there is a column named "Collections", and with a [edit] button
+* If I click on that button, an dropdown menu that is similar to the Add dropdown menu appeared.
+* It is a dropdown menu with multiple check box, I check and uncheck the ones I desired, and click the [update] button on the bottom of menu.
+* Hikes table will update without refresh.
+
+### Delete
+* When I am looking at the hikes table, there is an [X] button (or [delete] button) at the end of the row.
+*If I click on the delete button, the hike will disappear from the table without refresh.
+
+
 
 # Search Bar
 
