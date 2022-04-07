@@ -12,7 +12,7 @@
 
 ### Acceptance Criteria
 * When I'm on the /signup page:
-&nbsp;&nbsp; * I would like to be able to enter my email, username, and preferred password and confirmation password on a clearly laid out form.
+* I would like to be able to enter my email, username, and preferred password and confirmation password on a clearly laid out form.<space><space>
 > * There should be a form with email, username, password, and confirmed password field.
 > * The form should clearly indicate what information is required, and any password requirements.
 > * There should be buttons saying "sign up" and "cancel" at the bottom of the form.
