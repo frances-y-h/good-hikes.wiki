@@ -71,15 +71,17 @@ Acceptance Criteria
 As a registered user, I want to be able to access my collections when I go to "My Hikes" page.
 * on the "My Hikes" page, the left side bar shows my collections, starting from the default:
 
-> Collections [Edit]
-> All (5)
-> Want to hike (0)
-> Planneed hikes (upcoming hikes) (0)
-> Hiked (0)
-> ----
-> My Collections
-> More customer collections (0)
-> Button to add collections
+```
+Collections [Edit]
+All (5)
+Want to hike (0)
+Planneed hikes (upcoming hikes) (0)
+Hiked (0)
+----
+My Collections
+My custom hikes (0)
+[Button] to add collections
+```
 
 * on the center of the screen, it shows my recently added/edit hikes, also pointing out which collections they are in
 * clicking on the collections, it will take me to a page with hikes saved under the collections. I can save the same hike in multiple Collection.
