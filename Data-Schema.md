@@ -1,6 +1,5 @@
 
-![Screen Shot 2022-04-06 at 3 42 36 PM](https://user-images.githubusercontent.com/97005157/162084753-074d520d-b35b-4624-b5f8-13193fc0e808.png)
-
+![Screen Shot 2022-04-07 at 3 17 50 PM](https://user-images.githubusercontent.com/97005157/162328775-6f5cb7ff-1d32-4a6b-8f7c-201eb6e1220a.png)
 
 ```
 table Users {
@@ -26,6 +25,7 @@ table Cities {
 ```
 table States {
   id serial [pk]
+  abbriviation varchar
   name varcharacter [not null]
 }
 ```
