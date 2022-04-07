@@ -2,76 +2,83 @@
 
 # Users
 
-* At the top right of the page (inside the nav bar), there should be a div containing:
-    - As an unregistered and unauthorized user: a Log In button, and a Register button.
-    - As a registered and authorized user: The username displayed, and a Log Out button.
+-   At the top right of the page (inside the nav bar), there should be a div containing:
+    -   As an unregistered and unauthorized user: a Log In button, and a Register button.
+    -   As a registered and authorized user: The username displayed, and a Log Out button.
 
 ## Sign Up
-* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-* So that I can create collections of hikes, and write reviews/comments on hikes. So that I can seamlessly access the site's functionality.
+
+-   As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+-   So that I can create collections of hikes, and write reviews/comments on hikes. So that I can seamlessly access the site's functionality.
 
 ### Acceptance Criteria
-* When I'm on the /signup page:
-    - I would like to be able to enter my email, username, and preferred password and confirmation password on a clearly laid out form.
-    - There should be a form with email, username, password, and confirmed password field.
-    - The form should clearly indicate what information is required, and any password requirements.
-    - There should be buttons saying "sign up" and "cancel" at the bottom of the form.
-    - If the form was submitted with invalid data, the form should re-render with error messages and pre-populated fields excluding password and confirmed password.
-    - If I try to register with an email address that is already in use, it notifies me that the email address is already in use, and re-renders the form excluding password and confirmed password.
-    - If the form was submitted correctly, I should be redirected to the GoodHikes home page.
+
+-   When I'm on the /signup page:
+    -   I would like to be able to enter my email, username, and preferred password and confirmation password on a clearly laid out form.
+    -   There should be a form with email, username, password, and confirmed password field.
+    -   The form should clearly indicate what information is required, and any password requirements.
+    -   There should be buttons saying "sign up" and "cancel" at the bottom of the form.
+    -   If the form was submitted with invalid data, the form should re-render with error messages and pre-populated fields excluding password and confirmed password.
+    -   If I try to register with an email address that is already in use, it notifies me that the email address is already in use, and re-renders the form excluding password and confirmed password.
+    -   If the form was submitted correctly, I should be redirected to the GoodHikes home page.
 
 ## Log In
 
-* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-* So that I can access the GoodHikes website, leaving reviews and making personal hike collections. So that I can seamlessly access the site's functionality.
+-   As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+-   So that I can access the GoodHikes website, leaving reviews and making personal hike collections. So that I can seamlessly access the site's functionality.
 
 ### Acceptance Criteria
-* When I'm on the /login page:
-    - A form should populate with fields for email and password, with buttons underneath for Log In and "Not a Member? Sign Up"
-    - Upon a successful login, I will be redirected to the GoodHikes home page.
-    - Upon an unsuccessful login, I would like to see any errors that occurred, and have the form page re-rendered with the email populated.
-    - After a successful login, the top nav bar will display our username, showing that we are logged in.
-    - After a successful log in, the Log In button should change to a Log Out button, and there should no longer be a Register button.
+
+-   When I'm on the /login page:
+    -   A form should populate with fields for email and password, with buttons underneath for Log In and "Not a Member? Sign Up"
+    -   Upon a successful login, I will be redirected to the GoodHikes home page.
+    -   Upon an unsuccessful login, I would like to see any errors that occurred, and have the form page re-rendered with the email populated.
+    -   After a successful login, the top nav bar will display our username, showing that we are logged in.
+    -   After a successful log in, the Log In button should change to a Log Out button, and there should no longer be a Register button.
 
 ## Demo
 
 Demo User
-* As an unregistered and unauthorized user, I would like an easy to find a clear button on both the /signup and /login pages.
-* So that I can access the GoodHikes site as a guest without signing up or logging in.
-* So that I can browse hikes registered on the site
+
+-   As an unregistered and unauthorized user, I would like an easy to find a clear button on both the /signup and /login pages.
+-   So that I can access the GoodHikes site as a guest without signing up or logging in.
+-   So that I can browse hikes registered on the site
 
 Acceptance Criteria:
-* When I'm on either the /signup or /login pages:
-    - Next to the Register or Sign In button, there is a "Demo User" button allowing me to log in and access the site as a normal user.
-    - There should be no credentials required to sign in as a Demo User.
-    - Upon clicking the Demo User button, I should be redirected to the home page.
-    - When logged in as a Demo user, the Register Button should be gone. The Log Out Button should appear, along with a message stating I am logged in as a demo user.
-    - When signed in as a demo user, I should be able to browse hikes, add hikes to a Demo collection, and add reviews to hikes as a Demo user.
-    - The demo collections should only be viewable when logged on as the demo user
+
+-   When I'm on either the /signup or /login pages:
+    -   Next to the Register or Sign In button, there is a "Demo User" button allowing me to log in and access the site as a normal user.
+    -   There should be no credentials required to sign in as a Demo User.
+    -   Upon clicking the Demo User button, I should be redirected to the home page.
+    -   When logged in as a Demo user, the Register Button should be gone. The Log Out Button should appear, along with a message stating I am logged in as a demo user.
+    -   When signed in as a demo user, I should be able to browse hikes, add hikes to a Demo collection, and add reviews to hikes as a Demo user.
+    -   The demo collections should only be viewable when logged on as the demo user
 
 ## Log Out
 
-* As a logged in user, I want to be able log out of of GoodHikes
-* So that I can keep my information secure after I am done using GoodHikes.
+-   As a logged in user, I want to be able log out of of GoodHikes
+-   So that I can keep my information secure after I am done using GoodHikes.
 
 Acceptance Criteria
 
-* Upon log in, the Log In button in the upper right should be replaced with a Log Out button.
-* The button should be visible at the top of the HTML document for every page that I navigate to, for easy access.
-* Upon clicking on the log out button:
-    - An alert should pop up, notifying me that the website is logging me out.
-    - I should be redirected to the home page.
-    - After being redirected, the Log Out button should now return to the original state of a Log In button, and my username should no longer show up next to the Log In / Register Buttons.
-
+-   Upon log in, the Log In button in the upper right should be replaced with a Log Out button.
+-   The button should be visible at the top of the HTML document for every page that I navigate to, for easy access.
+-   Upon clicking on the log out button:
+    -   An alert should pop up, notifying me that the website is logging me out.
+    -   I should be redirected to the home page.
+    -   After being redirected, the Log Out button should now return to the original state of a Log In button, and my username should no longer show up next to the Log In / Register Buttons.
 
 # Reviews
 
 # Collections
+
 ## Get
+
 As a registered user, I want to be able to access my collections when I go to "My Hikes" page.
 
 ### Acceptance Criteria
-* on the "My Hikes" page, the left side bar shows my collections, starting from the default:
+
+-   on the "My Hikes" page, the left side bar shows my collections, starting from the default:
 
 ```
 Collections [Edit]
@@ -84,127 +91,163 @@ My Collections
 My custom hikes (0)
 [Button] to add collections
 ```
-* on the center of the screen, it shows my recently added/edit hikes, also pointing out which collections they are in
-* clicking on the collections, it will take me to a page with hikes saved under the collections. I can save the same hike in multiple Collection.
+
+-   on the center of the screen, it shows my recently added/edit hikes, also pointing out which collections they are in
+-   clicking on the collections, it will take me to a page with hikes saved under the collections. I can save the same hike in multiple Collection.
 
 ## Add
+
 ### Acceptance Criteria
-* When I click on the button to add collection, a small div saying "Add a collection [input field] [Add]" shows up without needing to refresh the page.
-* I can type in less than 50 characters for the collection name.
-* after I successfully created a collection, the "My collections" updates without needing to refresh page.
-* if I accidentally typed in a duplicate name, an alert pops up and says "Collection could not be created. Collection name is either invalid or duplicate".
+
+-   When I click on the button to add collection, a small div saying "Add a collection [input field] [Add]" shows up without needing to refresh the page.
+-   I can type in less than 50 characters for the collection name.
+-   after I successfully created a collection, the "My collections" updates without needing to refresh page.
+-   if I accidentally typed in a duplicate name, an alert pops up and says "Collection could not be created. Collection name is either invalid or duplicate".
 
 ## Update
+
 ### Acceptance Criteria
-* in order to updated the name of my collections, there is a button next to "Collections"
-* After I clicked on the button "Edit", I'll been taken to a page showing all my customer collection names, with [Edit][Delete] button
-* If I click on the [Edit] button, the field becomes an input field pre-populated with the information. [Edit] Button is changed to [Update], and [cancel] showed up. [Delete] button is still there.
-* After I pressed the [update] button, the information updated without needing to refresh page.
-* If I enter empty string/ duplicate/ or more than 50 characters, I get an alert message.
+
+-   in order to updated the name of my collections, there is a button next to "Collections"
+-   After I clicked on the button "Edit", I'll been taken to a page showing all my customer collection names, with [Edit][delete] button
+-   If I click on the [Edit] button, the field becomes an input field pre-populated with the information. [Edit] Button is changed to [Update], and [cancel] showed up. [Delete] button is still there.
+-   After I pressed the [update] button, the information updated without needing to refresh page.
+-   If I enter empty string/ duplicate/ or more than 50 characters, I get an alert message.
 
 ## Delete
-### Acceptance Criteria
-* when I am in the "Edit my collections" page, I can click the [delete] button right next to the name of the collection I want to delete.
-* If there are hikes saved under the collection, I will get an alert message making sure I want to delete it.
-* after clicking [delete], the collection is going without refreshing the page.
 
+### Acceptance Criteria
+
+-   when I am in the "Edit my collections" page, I can click the [delete] button right next to the name of the collection I want to delete.
+-   If there are hikes saved under the collection, I will get an alert message making sure I want to delete it.
+-   after clicking [delete], the collection is going without refreshing the page.
 
 ## CRUD for hikes in collections
-* after I go into any of my collections page, I can see the list of hikes I've added to the collection.
+
+-   after I go into any of my collections page, I can see the list of hikes I've added to the collection.
 
 ## Add
-### Acceptance Criteria
-* to Add a hike to any of the collections, I have to be at the Hike page. If I am logged in, I can see "Want to Hike". It is a dropdown menu with multiple check boxes of list of collections, both default and custom, that I can add to.
-* After clicking on the collection I want to add to and click [Add], a small line of word saying "added to xxx collection" appeared under the dropdown menu.
 
+### Acceptance Criteria
+
+-   to Add a hike to any of the collections, I have to be at the Hike page. If I am logged in, I can see "Want to Hike". It is a dropdown menu with multiple check boxes of list of collections, both default and custom, that I can add to.
+-   After clicking on the collection I want to add to and click [Add], a small line of word saying "added to xxx collection" appeared under the dropdown menu.
 
 ## Update
+
 ### Acceptance Criteria
-* to update the hikes in collections, I need to go to "My Hikes" page, go to the specific collection page, so you can see the hikes listed under.
-* In the table hikes, there is a column named "Collections", and with a [edit] button
-* If I click on that button, an dropdown menu that is similar to the Add dropdown menu appeared.
-* It is a dropdown menu with multiple check box, I check and uncheck the ones I desired, and click the [update] button on the bottom of menu.
-* Hikes table will update without refresh.
+
+-   to update the hikes in collections, I need to go to "My Hikes" page, go to the specific collection page, so you can see the hikes listed under.
+-   In the table hikes, there is a column named "Collections", and with a [edit] button
+-   If I click on that button, an dropdown menu that is similar to the Add dropdown menu appeared.
+-   It is a dropdown menu with multiple check box, I check and uncheck the ones I desired, and click the [update] button on the bottom of menu.
+-   Hikes table will update without refresh.
 
 ## Delete
+
 ### Acceptance Criteria
-* When I am looking at the hikes table, there is an [X] button (or [delete] button) at the end of the row.
-* If I click on the delete button, the hike will disappear from the table without refresh.
 
-
+-   When I am looking at the hikes table, there is an [X] button (or [delete] button) at the end of the row.
+-   If I click on the delete button, the hike will disappear from the table without refresh.
 
 # Search Bar
 
+### Whether Signed in or Not:
+
+-   As a User, I want to be able to type a query in a search bar and see relevant hike results in a dropdown pop up.
+    -   So that I can find hikes relevant to my interests or needs
+-   As a User, when I type in a hike name, or a location, or a tag, I expect to see a list of relevant hike results in a dropdown pop up
+    -   So that I can find relevant hikes via different search criteria
+-   As a User, when I click on a hike result I expect to be taken to that hike's details page
+    -   So that I can view more details about the hike of interest
+-   As a User, when I want to do a more advanced search, I expect to find a link at the bottom of the results list that takes me a search page with advanced search options
+    -   So that I can better find what I am looking for
+-   As a User, when my query returns no results, I expect to find a message that let's me know and a link to a more advanced search page
+    -   So that I can better find what I am looking for
+
+### Acceptance Criteria:
+
+-   When I'm on the home page (/) there should be a search bar in the nav bar
+    -   the search bar should have greyed out placeholder text with instructions that read "Search hikes"
+-   When I type in a search query, a list of relevant results appear below the search bar
+-   At the bottom of the list of relevant results I expect a link that reads "See all results for <"search query">
+    -   When I click this link I expect to be taken to another page that shows advanced search options
+-   When no results are found, a message appears letting me no there are no results.
+    -   Below that message is a link that reads "Continue your search for '{query}..."
+        -   When I click this link I expect to be taken to another page that shows advanced search options
 
 
 
-
-## Create
-
-### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
-
-### Acceptance Criteria
-* 
-* 
-
-## Read
-
-### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
-
-### Acceptance Criteria
-* 
-* 
-
-## Update
-
-### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
-
-### Acceptance Criteria
-* 
-* 
-
-## Delete
-
-### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
-
-### Acceptance Criteria
-* 
-* 
-
-
-
-
-
-
+#TEMPLATE
 
 ## Create
 
 ### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
 
 ### Acceptance Criteria
-* 
-* 
+
+-
+-
 
 ## Read
 
 ### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
 
 ### Acceptance Criteria
-* 
-* 
+
+-
+-
 
 ## Update
 
 ### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
 
 ### Acceptance Criteria
-* 
-* 
+
+-
+-
 
 ## Delete
 
 ### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
 
 ### Acceptance Criteria
-* 
-* 
+
+-
+-
+
+## Create
+
+### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
+
+### Acceptance Criteria
+
+-
+-
+
+## Read
+
+### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
+
+### Acceptance Criteria
+
+-
+-
+
+## Update
+
+### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
+
+### Acceptance Criteria
+
+-
+-
+
+## Delete
+
+### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
+
+### Acceptance Criteria
+
+-
+-
