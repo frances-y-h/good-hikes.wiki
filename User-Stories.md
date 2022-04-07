@@ -53,7 +53,7 @@ Acceptance Criteria:
     - When signed in as a demo user, I should be able to browse hikes, add hikes to a Demo collection, and add reviews to hikes as a Demo user.
     - The demo collections should only be viewable when logged on as the demo user
 
-Log Out
+## Log Out
 
 * As a logged in user, I want to be able log out of of GoodHikes
 * So that I can keep my information secure after I am done using GoodHikes.
