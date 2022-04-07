@@ -1,8 +1,8 @@
 # Good Hikes User Stories
 
 * At the top right of the page (inside the nav bar), there should be a div containing:
-> * As an unregistered and unauthorized user: a Log In button, and a Register button.
-> * As a registered and authorized user: The username displayed, and a Log Out button.
+&ensp; * As an unregistered and unauthorized user: a Log In button, and a Register button.
+&ensp; * As a registered and authorized user: The username displayed, and a Log Out button.
 
 ## Users
 
