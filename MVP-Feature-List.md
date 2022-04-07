@@ -35,7 +35,7 @@
 ## 5. Search Bar / or tags
 * search by name, city, state, or a tag
 * Search based off a string query
-* Add filter toggles to limit search - filter based on hike data column
+* (bonus) Add filter toggles to limit search - filter based on hike data column
 
 ## 6. Production README
 * Brief explanation of what the app is and does.
