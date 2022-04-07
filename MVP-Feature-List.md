@@ -33,7 +33,7 @@
 * (bonus) dates hiked
 
 ## 5. Search Bar / or tags
-* search by name, location or other hike data column
+* search by name, city, state, or a tag
 * Search based off a string query
 * Add filter toggles to limit search - filter based on hike data column
 
