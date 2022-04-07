@@ -1,5 +1,9 @@
 # Good Hikes User Stories
 
+* At the top right of the page (inside the nav bar), there should be a div containing:
+> * As an unregistered and unauthorized user: a Log In button, and a Register button.
+> * As a registered and authorized user: The username displayed, and a Log Out button.
+
 ## Users
 
 ## Sign Up
@@ -28,6 +32,7 @@
 > * Upon a successful login, I will be redirected to the GoodHikes home page.
 > * Upon an unsuccessful login, I would like to see any errors that occurred, and have the form page re-rendered with the email populated.
 > * After a successful login, the top nav bar will display our username, showing that we are logged in.
+> * After a successful log in, the Log In button should change to a Log Out button, and there should no longer be a Register button.
 
 
 
@@ -35,10 +40,34 @@
 
 
 Demo User
-As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-When I'm on either the /signup or /login pages:
-I can click on a Demo User button to log me in and allow me access as a normal user.
-So that I can test the site's features and functionality without needing to stop and enter credentials.
+* As an unregistered and unauthorized user, I would like an easy to find a clear button on both the /signup and /login pages.
+* So that I can access the GoodHikes site as a guest without signing up or logging in.
+* So that I can browse hikes registered on the site
+
+Acceptance Criteria:
+* When I'm on either the /signup or /login pages:
+> * Next to the Register or Sign In button, there is a "Demo User" button allowing me to log in and access the site as a normal user.
+> * There should be no credentials required to sign in as a Demo User.
+> * Upon clicking the Demo User button, I should be redirected to the home page.
+> * When logged in as a Demo user, the Register Button should be gone. The Log Out Button should appear, along with a message stating I am logged in as a demo user.
+> * When signed in as a demo user, I should be able to browse hikes, add hikes to a Demo collection, and add reviews to hikes as a Demo user.
+> * The demo collections should only be viewable when logged on as the demo user
+
+Log Out
+
+* As a logged in user, I want to be able log out of of GoodHikes
+* So that I can keep my information secure after I am done using GoodHikes.
+
+Acceptance Criteria
+
+* Upon log in, the Log In button in the upper right should be replaced with a Log Out button.
+* The button should be visible at the top of the HTML document for every page that I navigate to, for easy access.
+* Upon clicking on the log out button:
+> * An alert should pop up, notifying me that the website is logging me out.
+> * I should be redirected to the home page.
+> * After being redirected, the Log Out button should now return to the original state of a Log In button, and my username should no longer show up next to the Log In / Register Buttons.
+
+
 
 
 
