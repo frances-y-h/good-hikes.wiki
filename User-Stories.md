@@ -1,10 +1,10 @@
 # Good Hikes User Stories
 
+# Users
+
 * At the top right of the page (inside the nav bar), there should be a div containing:
     - As an unregistered and unauthorized user: a Log In button, and a Register button.
     - As a registered and authorized user: The username displayed, and a Log Out button.
-
-## Users
 
 ## Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
@@ -20,7 +20,6 @@
     - If I try to register with an email address that is already in use, it notifies me that the email address is already in use, and re-renders the form excluding password and confirmed password.
     - If the form was submitted correctly, I should be redirected to the GoodHikes home page.
 
-
 ## Log In
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
@@ -34,10 +33,7 @@
     - After a successful login, the top nav bar will display our username, showing that we are logged in.
     - After a successful log in, the Log In button should change to a Log Out button, and there should no longer be a Register button.
 
-
-
 ## Demo
-
 
 Demo User
 * As an unregistered and unauthorized user, I would like an easy to find a clear button on both the /signup and /login pages.
@@ -67,6 +63,12 @@ Acceptance Criteria
     - I should be redirected to the home page.
     - After being redirected, the Log Out button should now return to the original state of a Log In button, and my username should no longer show up next to the Log In / Register Buttons.
 
+
+# Reviews
+
+# Collections
+
+# Search Bar
 
 
 
