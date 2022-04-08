@@ -1,4 +1,5 @@
-![Screen Shot 2022-04-08 at 12 54 45 PM](https://user-images.githubusercontent.com/97005157/162517342-cff9d161-0cb2-4067-bfa3-ae0b86aa90fb.png)
+![Screen Shot 2022-04-08 at 4 00 21 PM](https://user-images.githubusercontent.com/97005157/162544514-f796fa0b-e144-4f31-ada9-8a9fe1a8e560.png)
+
 
 ```
 table Users {
@@ -50,11 +51,7 @@ table Hikes {
   length numeric
   elevationChange integer
   difficultyId integer
-  parking boolean
-  restrooms boolean
-  paved boolean
   routeTypeId integer
-  dogFriendly boolean
   imgUrl text
 }
 Ref: "Hikes"."cityParkId" < "CityParks"."id"
