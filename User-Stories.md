@@ -165,40 +165,45 @@
 
 ## Read Reviews
 
--   As a user (logged in or logged out) on the hike page I can see all of the reviews and ratings for the specific hike...
-
-    -   so I can make informed decision whether this hike is good to take
+-   As a user (logged in or logged out) on a hike page I can see all of the reviews (both verbal content and a rating) for a specific hike...
+    -   so I can make informed decision whether I want to take a specific hike
 
 -   Acceptance Criteria:
-    -   [ ] On the hike page there should be a field with numerical representation of the rating for the given hike
-    -   [ ] The list of reviews(10? reviews per page) should be easy to read and tell apart from one another
+    -   [ ] On a specific hike's profile page, under the hike's main descriptive information:
+    -   [ ] There is a visual and numerical representation of the average rating for the hike
+    -   [ ] There is a list of reviews, if any exist
+    -   [ ] Each review consists of a individual user's rating (1-5) and some optional text 
+    -   [ ] The reviews are listed in order from most recently updated or created
+    -   [ ] The list of reviews, if any, should be easy to read and tell apart from one another (10? reviews per page) 
 
 ## Create Reviews
 
 -   As a logged in user I can evaluate a chosen hike using rating and I can leave a review for this hike...
-    -   so that I can contribute to the site and share my hike knowledge
+    -   so that I can contribute to the site and share my hike knowledge with other users
 -   As a logged in user I can rate the hike with only numerical rating without leaving a text review...
-
     -   because sometimes I'm exhausted after a good hike so I can't type a lot
 
 -   Acceptance Criteria:
-    -   [ ] There should be a button on the hike page before all comments to take me to a form / pop-up form (???) for creating a new rating/review
-    -   [ ] There should be a field for numerical rating of trail
-    -   [ ] There should be a textarea field for text review
-    -   [ ] If pop-up form there should be a small button for closing the form
-    -   [ ] The form should clearly indicate what information is necessary
-    -   [ ] If the form is submitted with invalid data, the form should re-render / showed with error messages and prepopulated fields which have no errors
-    -   [ ] If the form is submitted correctly, I should be redirected to the hike page with my rating/review added
+    -   [ ] On a specific hike page, there should be a button located before all Reviews that says 'Add a review'
+    -   [ ] When I click this button, it takes me to a form or a form pops up (???) for creating a new rating/review
+    -   [ ] In the form:
+        -   [ ] There should be a field for a numerical rating of trail (1-5)
+        -   [ ] There should be a textarea field for a text review
+        -   [ ] If pop-up form there should be a small button for closing the form
+        -   [ ] The form should clearly indicate what information is necessary
+        -   [ ] If the form is submitted with invalid data, the form should be rendered again with any error messages displayed and fields pre-populated with any data that was submitted 
+        -   [ ] If the form is submitted with valid data, I should be redirected to the hike page with my rating/review added
+        -   [ ] Or the modal/pop-up should disappear and the review should appear at the top of the list
 
 ## Update Reviews
 
--   As a logged in user, I can edit my own ratings/reviews...
+-   As a logged in user, I can edit my reviews I made...
 
-    -   so that I can make changes to my posts as desired
+    -   so that I can make changes to my reviews as desired
 
 -   Acceptance Criteria:
-    -   [ ] There should be a button under ratings/reviews I created to edit that rating/post
-    -   [ ] Edit button should reveal a form(pop-up) prepopulated with rating/review info and a submit button
+    -   [ ] There should be a button under all reviews I created to edit that review
+    -   [ ] when clicked, the edit button should reveal a form(pop-up) pre-populated with rating/review info and a submit button
     -   [ ] If pop-up form there should be a small button for closing the form
     -   [ ] Form should contain valid data, if not errors should be displayed for user
     -   [ ] Fetch new post data on successful submission
