@@ -15,7 +15,8 @@
 -   As a Project Manager, I want to see an updated favicon...
     -   so that I can easily identify your application in a list of tabs.
 -   Acceptance Criteria:
-    -   [ ] Favicon has been updated from the default icon provided by the project starter. See https://www.favicon-generator.org/ for a simple favicon generator
+    -   [ ] Favicon has been updated from the default icon provided by the project starter.
+    - See https://www.favicon-generator.org/ for a simple favicon generator
 
 ### Deploy for the first time
 
