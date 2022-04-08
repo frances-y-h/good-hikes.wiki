@@ -34,3 +34,24 @@ for (let hikeId = 1; hikeId <= numOfHikes; hikeId++) {
 
 console.log(seed.join(''))
 ```
+
+object version
+```js
+for (let hikeId = 1; hikeId <= numOfHikes; hikeId++) {
+  let min = 4;
+  let max = 6;
+  let totalTags = Math.floor(Math.random() * (max - min + 1) + min);
+  let tagArrCopy = tagArr.slice();
+  for (let j = 1; j <= totalTags; j++) {
+    let random = Math.floor(Math.random() * tagArrCopy.length);
+    let randomTagId = tagArrCopy.splice(random, 1)[0];
+    let obj = {};
+    obj.hikeId = hikeId;
+    obj.tagId = randomTagId;
+    obj.createdAt = new Date();
+    obj.updatedAt = new Date();
+
+    seed.push(obj)
+  }
+}
+```
