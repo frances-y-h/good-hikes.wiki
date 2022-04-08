@@ -70,6 +70,51 @@ Acceptance Criteria
 
 # Reviews
 
+## Read
+- As a user (logged in or logged out) on the hike page I can see all of the reviews and ratings for the specific hike
+- so I can make informed decision whether this hike is good to take
+
+Acceptance Criteria:
+- On the hike page there should be a field with numerical representation of the rating for the given hike
+- The list of reviews(10? reviews per page) should be easy to read and tell apart from one another
+
+## Create
+- As a logged in user I can evaluate a chosen hike using rating and I can leave a review for this hike
+- so that I can contribute to the site and share my hike knowledge
+- As a logged in user I can rate the hike with only numerical rating without leaving a text review
+- because sometimes I'm exhausted after a good hike so I can't type a lot
+
+Acceptance Criteria:
+- There should be a button on the hike page before all comments to take me to a form / pop-up form (???) for creating a new rating/review
+- There should be a field for numerical rating of trail
+- There should be a textarea field for text review
+- If pop-up form there should be a small button for closing the form
+- The form should clearly indicate what information is necessary
+- If the form is submitted with invalid data, the form should re-render / showed with error messages and prepopulated fields which have no errors
+- If the form is submitted correctly, I should be redirected to the hike page with my rating/review added
+
+## Update
+- As a logged in user, I can edit my own ratings/reviews
+- so that I can make changes to my posts as desired
+
+Acceptance Criteria:
+- There should be a button under ratings/reviews I created to edit that rating/post
+- Edit button should reveal a form(pop-up) prepopulated with rating/review info and a submit button
+- If pop-up form there should be a small button for closing the form
+- Form should contain valid data, if not errors should be displayed for user
+- Fetch new post data on successful submission
+- If submitted without error, form should close/hide and rating/review should be updated with new data
+
+## Delete
+- As a logged in user, I can delete my own ratings/reviews
+- so that I can remove my own content if I decide I'd like to
+
+Acceptance Criteria:
+- Each rating/review should have a delete button if I created the rating/review
+- Perform a check to ensure the user is deleting their own rating/review
+- After clicking delete, prompt user to confirm or cancel
+- Upon successful submission of request, remove rating/review from page (without refreshing)
+
 # Collections
 
 ## Get
