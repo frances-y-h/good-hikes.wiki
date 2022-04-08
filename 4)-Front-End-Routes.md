@@ -67,8 +67,8 @@ Displays a left hand menu showing all of your collections (including the default
 A table of hikes in the center of the page displays the selected collection. By default, the completed hikes collection is shown.
 
 -   NavBar Links
--   GET /collections/:id (updates table display)
--   POST /collections (add new collection)
+-   GET /collections/:id (updates table display). | API ROUTE
+-   POST /collections (add new collection). | API ROUTE
 -   GET /collections/edit (edit name or delete)
 
 ## /collections/edit
@@ -78,9 +78,9 @@ A table of hikes in the center of the page displays the selected collection. By 
 Displays a list of collections for that user with edit and delete buttons for each collection.
 
 -   NavBar Links
--   PUT /collections/:id (edit collection)
--   DELETE /collections/:id (delete collection)
--   POST /collections (add new collection)
+-   PUT /collections/:id (edit collection) | API ROUTE
+-   DELETE /collections/:id (delete collection) | API ROUTE
+-   POST /collections (add new collection) | API ROUTE
 
 ## /search OR /search?q=:query
 
@@ -90,4 +90,4 @@ Displays a search bar with filter toggles and  search results based off user inp
 
 -   NavBar Links
 -   GET /hikes/:id
--   POST /search?q=:query (click search button)
+-   POST /search?q=:query (click search button, updates hike table) | API ROUTE
