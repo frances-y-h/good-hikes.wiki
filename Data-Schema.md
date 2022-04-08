@@ -1,5 +1,5 @@
 
-![Screen Shot 2022-04-07 at 3 17 50 PM](https://user-images.githubusercontent.com/97005157/162328775-6f5cb7ff-1d32-4a6b-8f7c-201eb6e1220a.png)
+<img width="699" alt="Screen Shot 2022-04-08 at 8 22 23 AM" src="https://user-images.githubusercontent.com/97005157/162473012-3451cc26-93bc-47ef-90bd-01ac64ca74ed.png">
 
 ```
 table Users {
