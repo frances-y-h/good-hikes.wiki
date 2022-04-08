@@ -56,7 +56,7 @@
     -   [ ] The user is redirected to an appropriate page (determined by the developer)
     -   [ ] The user can visually identify they’ve been logged in by having their username displayed in the navigation bar.
 
-### Error handling Complete
+### LogIn/Signup Error handling Complete
 
 -   As a Developer, I want to validate the LogIn/Signup forms being submitted...
     -   so my users have a good experience when using my application.
@@ -163,7 +163,7 @@
 
 # 2) Reviews
 
-## Read
+## Read Reviews
 
 -   As a user (logged in or logged out) on the hike page I can see all of the reviews and ratings for the specific hike...
 
@@ -173,7 +173,7 @@
     -   [ ] On the hike page there should be a field with numerical representation of the rating for the given hike
     -   [ ] The list of reviews(10? reviews per page) should be easy to read and tell apart from one another
 
-## Create
+## Create Reviews
 
 -   As a logged in user I can evaluate a chosen hike using rating and I can leave a review for this hike...
     -   so that I can contribute to the site and share my hike knowledge
@@ -190,7 +190,7 @@
     -   [ ] If the form is submitted with invalid data, the form should re-render / showed with error messages and prepopulated fields which have no errors
     -   [ ] If the form is submitted correctly, I should be redirected to the hike page with my rating/review added
 
-## Update
+## Update Reviews
 
 -   As a logged in user, I can edit my own ratings/reviews...
 
@@ -204,7 +204,7 @@
     -   [ ] Fetch new post data on successful submission
     -   [ ] If submitted without error, form should close/hide and rating/review should be updated with new data
 
-## Delete
+## Delete Reviews
 
 -   As a logged in user, I can delete my own ratings/reviews...
 
@@ -219,7 +219,7 @@
 
 # 3) Collections
 
-## Get
+## Get Collections
 
 -   As a registered user, I want to be able to access my collections when I go to "My Hikes" page...
 
@@ -241,7 +241,7 @@
     -   [ ] on the center of the screen, it shows my recently added/edit hikes, also pointing out which collections they are in
     -   [ ] clicking on the collections, it will take me to a page with hikes saved under the collections. I can save the same hike in multiple Collection.
 
-## Add
+## Create Collections
 
 -   Acceptance Criteria:
     -   [ ] When I click on the button to add collection, a small div saying "Add a collection [input field] [Add]" shows up without needing to refresh the page.
@@ -249,7 +249,7 @@
     -   [ ] after I successfully created a collection, the "My collections" updates without needing to refresh page.
     -   [ ] if I accidentally typed in a duplicate name, an alert pops up and says "Collection could not be created. Collection name is either invalid or duplicate".
 
-## Update
+## Update Collections
 
 -   Acceptance Criteria:
     -   [ ] in order to updated the name of my collections, there is a button next to "Collections"
@@ -258,7 +258,7 @@
     -   [ ] After I pressed the [update] button, the information updated without needing to refresh page.
     -   [ ] If I enter empty string/ duplicate/ or more than 50 characters, I get an alert message.
 
-## Delete
+## Delete Collections
 
 -   Acceptance Criteria:
     -   [ ] when I am in the "Edit my collections" page, I can click the [delete] button right next to the name of the collection I want to delete.
@@ -269,13 +269,13 @@
 
 -   after I go into any of my collections page, I can see the list of hikes I've added to the collection.
 
-## Add
+## Add a Hike
 
 -   Acceptance Criteria:
     -   [ ] to Add a hike to any of the collections, I have to be at the Hike page. If I am logged in, I can see "Want to Hike". It is a dropdown menu with multiple check boxes of list of collections, both default and custom, that I can add to.
     -   [ ] After clicking on the collection I want to add to and click [Add], a small line of word saying "added to xxx collection" appeared under the dropdown menu.
 
-## Update
+## Update Hikes in Collection
 
 -   Acceptance Criteria:
     -   [ ] to update the hikes in collections, I need to go to "My Hikes" page, go to the specific collection page, so you can see the hikes listed under.
@@ -284,7 +284,7 @@
     -   [ ] It is a dropdown menu with multiple check box, I check and uncheck the ones I desired, and click the [update] button on the bottom of menu.
     -   [ ] Hikes table will update without refresh.
 
-## Delete
+## Delete a Hike
 
 -   Acceptance Criteria:
     -   [ ] When I am looking at the hikes table, there is an [X] button (or [delete] button) at the end of the row.
