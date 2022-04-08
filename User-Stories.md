@@ -166,21 +166,23 @@
 ## Read Reviews
 
 -   As a user (logged in or logged out) on a hike page I can see all of the reviews (both verbal content and a rating) for a specific hike...
+
     -   so I can make informed decision whether I want to take a specific hike
 
 -   Acceptance Criteria:
     -   On a specific hike's profile page, under the hike's main descriptive information:
         -   [ ] There is a visual and numerical representation of the average rating for the hike
         -   [ ] Under that, there is a list of reviews, if any exist
-        -   [ ] Each review consists of a individual user's rating (1-5) and some optional text 
+        -   [ ] Each review consists of a individual user's rating (1-5) and some optional text
         -   [ ] The reviews are listed in order from most recently updated or created
-        -   [ ] The list of reviews, if any, should be easy to read and tell apart from one another (10? reviews per page) 
+        -   [ ] The list of reviews, if any, should be easy to read and tell apart from one another (10? reviews per page)
 
 ## Create Reviews
 
 -   As a logged in user I can evaluate a chosen hike using rating and I can leave a review for this hike...
     -   so that I can contribute to the site and share my hike knowledge with other users
 -   As a logged in user I can rate the hike with only numerical rating without leaving a text review...
+
     -   because sometimes I'm exhausted after a good hike so I can't type a lot
 
 -   Acceptance Criteria:
@@ -191,7 +193,7 @@
         -   [ ] There should be a textarea field for a text review
         -   [ ] If pop-up form there should be a small button for closing the form
         -   [ ] The form should clearly indicate what information is necessary
-        -   [ ] If the form is submitted with invalid data, the form should be rendered again with any error messages displayed and fields pre-populated with any data that was submitted 
+        -   [ ] If the form is submitted with invalid data, the form should be rendered again with any error messages displayed and fields pre-populated with any data that was submitted
         -   [ ] If the form is submitted with valid data, I should be redirected to the hike page with my rating/review added
         -   [ ] Or the modal/pop-up should disappear and the review should appear at the top of the list
 
@@ -295,9 +297,9 @@
     -   [ ] When I am looking at the hikes table, there is an [X] button (or [delete] button) at the end of the row.
     -   [ ] If I click on the delete button, the hike will disappear from the table without refresh.
 
-# 4) Search Bar
+# 4) Search
 
-### Whether Signed in or Not:
+## Search Bar on Home page (Whether Signed in or Not)
 
 -   As a User, I want to be able to type a query in a search bar and see relevant hike results in a dropdown pop up.
     -   So that I can find hikes relevant to my interests or needs
@@ -305,21 +307,38 @@
     -   So that I can find relevant hikes via different search criteria
 -   As a User, when I click on a hike result I expect to be taken to that hike's details page
     -   So that I can view more details about the hike of interest
--   As a User, when I want to do a more advanced search, I expect to find a link at the bottom of the results list that takes me a search page with advanced search options
+-   As a User, when I want to do a more advanced search, I expect to find a link at the bottom of the results list that takes me to a search page with advanced search options
     -   So that I can better find what I am looking for
--   As a User, when my query returns no results, I expect to find a message that let's me know and a link to a more advanced search page
+-   As a User, when my query returns no results, I expect to find a message that let's me know no results were found and a link to a more advanced search page
+
     -   So that I can better find what I am looking for
 
-### Acceptance Criteria:
+-   Acceptance Criteria:
 
--   When I'm on the home page (/) there should be a search bar in the nav bar
-    -   the search bar should have greyed out placeholder text with instructions that read "Search hikes"
--   When I type in a search query, a list of relevant results appear below the search bar
--   At the bottom of the list of relevant results I expect a link that reads "See all results for <"search query">
-    -   When I click this link I expect to be taken to another page that shows advanced search options
--   When no results are found, a message appears letting me no there are no results.
-    -   Below that message is a link that reads "Continue your search for '{query}..."
-        -   When I click this link I expect to be taken to another page that shows advanced search options
+    -   [ ] When I'm on the home page (/) there should be a search bar in the nav bar
+    -   [ ] The search bar should have greyed out placeholder text with instructions that read "Search Hikes"
+    -   When I type in a search query:
+        -   [ ] and results are found, a list of relevant results appear below the search bar
+            -   [ ] At the bottom of the list of relevant results I expect to see a link that reads "See all results for <"search query">
+                -   [ ] When I click this link I expect to be taken to another page that shows advanced search options
+        -   [ ] and no results are found, a message appears letting me know there are "No matches found"
+            -   [ ] Below that message is a link that reads "Continue your search for '{query}..."
+                -   [ ] When I click this link I expect to be taken to another page that shows advanced search options
+
+## Advanced Search Page (Whether Signed in or Not)
+
+-   As a User, when i want to refine my search, i expect to find a search page with advanced search options, including filters to help narrow my search
+
+    -   so that i can find the most relevant hikes to fit my needs
+
+-   Acceptance Criteria:
+    -   [ ] Upon being redirected to this page, I expect to find a title: "Search" above a search bar, with a "search" button next to it
+    -   [ ] The search bar should be prepopulated with my initial search query from the home page
+    -   [ ] I expect to see various dropdown menus that let me toggle whether to include various types of hikes
+    -   [ ] There should be a menu for state, city, tags, and bonus (hike properties such as length, elevation change, etc)
+    -   [ ] Below the search bar and toggle menus, i expect to see a list of Hikes pre-populated based on my original search query
+    -   [ ] After updating my search query and clicking the search button, I expect the list of hikes to re-populate based on my updated search query
+    -   [ ] When i click on a specific hike, I expect to be redirected to a profile page for that hike
 
 ## TEMPLATE
 
