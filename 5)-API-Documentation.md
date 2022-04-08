@@ -1,5 +1,5 @@
 # API-Routes:
-`This web app` uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
+This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
 ## /hikes/:id
 
@@ -8,7 +8,6 @@
 Displays general information about a specific hike, including an image, name, average rating.
 A description and then all the hike database info displayed. The page has a list of all the reviews/ratings associated with hike.
 
--   NavBar Links
 -   GET /hikes/:id/reviews (create review)     || API ROUTE
 -   PUT /reviews/:id (to edit review) in place || API ROUTE
 -   POST /hikes/:id/reviews (to submit hike)   || API ROUTE
@@ -32,7 +31,6 @@ A table of hikes in the center of the page displays the selected collection. By 
 
 Displays a list of collections for that user with edit and delete buttons for each collection.
 
--   NavBar Links
 -   PUT /collections/:id (edit collection)      || API ROUTE
 -   DELETE /collections/:id (delete collection) || API ROUTE
 -   POST /collections (add new collection)      || API ROUTE
