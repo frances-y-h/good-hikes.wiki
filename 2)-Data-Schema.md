@@ -1,5 +1,4 @@
-
-<img width="699" alt="Screen Shot 2022-04-08 at 8 22 23 AM" src="https://user-images.githubusercontent.com/97005157/162473012-3451cc26-93bc-47ef-90bd-01ac64ca74ed.png">
+![Screen Shot 2022-04-08 at 12 54 45 PM](https://user-images.githubusercontent.com/97005157/162517342-cff9d161-0cb2-4067-bfa3-ae0b86aa90fb.png)
 
 ```
 table Users {
@@ -17,7 +16,7 @@ table Difficulties {
 }
 ```
 ```
-table Cities {
+table CityParks {
   id seiral [pk]
   name varcharacter [not null]
 }
@@ -45,7 +44,7 @@ table RouteTypes {
 ```
 table Hikes {
   id serial [pk]
-  cityId integer
+  cityParkId integer
   stateId integer
   name varcharacter [not null]
   length numeric
@@ -56,8 +55,9 @@ table Hikes {
   paved boolean
   routeTypeId integer
   dogFriendly boolean
+  imgUrl text
 }
-Ref: "Hikes"."cityId" < "Cities"."id"
+Ref: "Hikes"."cityParkId" < "CityParks"."id"
 Ref: "Hikes"."stateId" < "States"."id"
 Ref: "Hikes"."difficultyId" < "Difficulties"."id"
 Ref: "Hikes"."id" < "Reviews"."hikeId"
