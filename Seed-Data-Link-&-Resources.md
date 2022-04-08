@@ -6,3 +6,31 @@ https://unsplash.com/
 
 Pexels
 https://www.pexels.com/search/loyalty/
+
+
+JoinHikeTags Generator
+```js
+let numOfHikes = 48;
+let numOfTags = 13;
+let tagArr = [];
+for (let k = 1; k <= numOfTags; k++) {
+  tagArr.push(k);
+}
+
+let seed = [];
+
+
+for (let hikeId = 1; hikeId <= numOfHikes; hikeId++) {
+  let min = 4;
+  let max = 6;
+  let totalTags = Math.floor(Math.random() * (max - min + 1) + min);
+  let tagArrCopy = tagArr.slice();
+  for (let j = 1; j <= totalTags; j++) {
+    let random = Math.floor(Math.random() * tagArrCopy.length);
+    let randomTagId = tagArrCopy.splice(random, 1);
+    seed.push(`{hikeId: ${hikeId}, tagId: ${randomTagId}, createdAt: new Date(), updatedAt: new Date()},`)
+  }
+}
+
+console.log(seed.join(''))
+```
