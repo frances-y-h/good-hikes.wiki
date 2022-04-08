@@ -169,12 +169,12 @@
     -   so I can make informed decision whether I want to take a specific hike
 
 -   Acceptance Criteria:
-    -   [ ] On a specific hike's profile page, under the hike's main descriptive information:
-    -   [ ] There is a visual and numerical representation of the average rating for the hike
-    -   [ ] There is a list of reviews, if any exist
-    -   [ ] Each review consists of a individual user's rating (1-5) and some optional text 
-    -   [ ] The reviews are listed in order from most recently updated or created
-    -   [ ] The list of reviews, if any, should be easy to read and tell apart from one another (10? reviews per page) 
+    -   On a specific hike's profile page, under the hike's main descriptive information:
+        -   [ ] There is a visual and numerical representation of the average rating for the hike
+        -   [ ] Under that, there is a list of reviews, if any exist
+        -   [ ] Each review consists of a individual user's rating (1-5) and some optional text 
+        -   [ ] The reviews are listed in order from most recently updated or created
+        -   [ ] The list of reviews, if any, should be easy to read and tell apart from one another (10? reviews per page) 
 
 ## Create Reviews
 
