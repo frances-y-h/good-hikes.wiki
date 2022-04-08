@@ -27,7 +27,7 @@ A table of hikes in the center of the page displays the selected collection. By 
 
 ## /collections/edit
 
-### Collections Splash Page
+### Collections Edit Page
 
 Displays a list of collections for that user with edit and delete buttons for each collection.
 
