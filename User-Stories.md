@@ -129,9 +129,7 @@
         -   [ ] After a successful login, the top nav bar will display our username, showing that we are logged in.
         -   [ ] After a successful log in, the Log In button should change to a Log Out button, and there should no longer be a Register button.
 
-## Demo
-
-Demo User
+## Demo User
 
 -   As an unregistered and unauthorized user, I would like an easy to find a clear button on both the /signup and /login pages...
 
@@ -139,6 +137,7 @@ Demo User
     -   So that I can browse hikes registered on the site
 
 -   Acceptance Criteria:
+
     -   When I'm on either the /signup or /login pages:
         -   [ ] Next to the Register or Sign In button, there is a "Demo User" button allowing me to log in and access the site as a normal user.
         -   [ ] There should be no credentials required to sign in as a Demo User.
@@ -149,80 +148,84 @@ Demo User
 
 ## Log Out
 
--   As a logged in user, I want to be able log out of of GoodHikes
--   So that I can keep my information secure after I am done using GoodHikes.
+-   As a logged in user, I want to be able log out of of GoodHikes...
 
-Acceptance Criteria:
+    -   So that I can keep my information secure after I am done using GoodHikes.
 
--   [ ] Upon log in, the Log In button in the upper right should be replaced with a Log Out button.
--   [ ] The button should be visible at the top of the HTML document for every page that I navigate to, for easy access.
--   [ ] Upon clicking on the log out button:
-    -   [ ] An alert should pop up, notifying me that the website is logging me out.
-    -   [ ] I should be redirected to the home page.
-    -   [ ] After being redirected, the Log Out button should now return to the original state of a Log In button, and my username should no longer show up next to the Log In / Register Buttons.
+-   Acceptance Criteria:
+
+    -   [ ] Upon log in, the Log In button in the upper right should be replaced with a Log Out button.
+    -   [ ] The button should be visible at the top of the HTML document for every page that I navigate to, for easy access.
+    -   [ ] Upon clicking on the log out button:
+        -   [ ] An alert should pop up, notifying me that the website is logging me out.
+        -   [ ] I should be redirected to the home page.
+        -   [ ] After being redirected, the Log Out button should now return to the original state of a Log In button, and my username should no longer show up next to the Log In / Register Buttons.
 
 # 2) Reviews
 
 ## Read
 
--   As a user (logged in or logged out) on the hike page I can see all of the reviews and ratings for the specific hike
--   so I can make informed decision whether this hike is good to take
+-   As a user (logged in or logged out) on the hike page I can see all of the reviews and ratings for the specific hike...
 
-Acceptance Criteria:
+    -   so I can make informed decision whether this hike is good to take
 
--   On the hike page there should be a field with numerical representation of the rating for the given hike
--   The list of reviews(10? reviews per page) should be easy to read and tell apart from one another
+-   Acceptance Criteria:
+    -   [ ] On the hike page there should be a field with numerical representation of the rating for the given hike
+    -   [ ] The list of reviews(10? reviews per page) should be easy to read and tell apart from one another
 
 ## Create
 
 -   As a logged in user I can evaluate a chosen hike using rating and I can leave a review for this hike...
     -   so that I can contribute to the site and share my hike knowledge
 -   As a logged in user I can rate the hike with only numerical rating without leaving a text review...
+
     -   because sometimes I'm exhausted after a good hike so I can't type a lot
 
-Acceptance Criteria:
-
--   [ ] There should be a button on the hike page before all comments to take me to a form / pop-up form (???) for creating a new rating/review
--   [ ] There should be a field for numerical rating of trail
--   [ ] There should be a textarea field for text review
--   [ ] If pop-up form there should be a small button for closing the form
--   [ ] The form should clearly indicate what information is necessary
--   [ ] If the form is submitted with invalid data, the form should re-render / showed with error messages and prepopulated fields which have no errors
--   [ ] If the form is submitted correctly, I should be redirected to the hike page with my rating/review added
+-   Acceptance Criteria:
+    -   [ ] There should be a button on the hike page before all comments to take me to a form / pop-up form (???) for creating a new rating/review
+    -   [ ] There should be a field for numerical rating of trail
+    -   [ ] There should be a textarea field for text review
+    -   [ ] If pop-up form there should be a small button for closing the form
+    -   [ ] The form should clearly indicate what information is necessary
+    -   [ ] If the form is submitted with invalid data, the form should re-render / showed with error messages and prepopulated fields which have no errors
+    -   [ ] If the form is submitted correctly, I should be redirected to the hike page with my rating/review added
 
 ## Update
 
 -   As a logged in user, I can edit my own ratings/reviews...
+
     -   so that I can make changes to my posts as desired
 
-Acceptance Criteria:
-
--   [ ] There should be a button under ratings/reviews I created to edit that rating/post
--   [ ] Edit button should reveal a form(pop-up) prepopulated with rating/review info and a submit button
--   [ ] If pop-up form there should be a small button for closing the form
--   [ ] Form should contain valid data, if not errors should be displayed for user
--   [ ] Fetch new post data on successful submission
--   [ ] If submitted without error, form should close/hide and rating/review should be updated with new data
+-   Acceptance Criteria:
+    -   [ ] There should be a button under ratings/reviews I created to edit that rating/post
+    -   [ ] Edit button should reveal a form(pop-up) prepopulated with rating/review info and a submit button
+    -   [ ] If pop-up form there should be a small button for closing the form
+    -   [ ] Form should contain valid data, if not errors should be displayed for user
+    -   [ ] Fetch new post data on successful submission
+    -   [ ] If submitted without error, form should close/hide and rating/review should be updated with new data
 
 ## Delete
 
 -   As a logged in user, I can delete my own ratings/reviews...
+
     -   so that I can remove my own content if I decide I'd like to
 
-Acceptance Criteria:
+-   Acceptance Criteria:
 
--   [ ] Each rating/review should have a delete button if I created the rating/review
--   [ ] Perform a check to ensure the user is deleting their own rating/review
--   [ ] After clicking delete, prompt user to confirm or cancel
--   [ ] Upon successful submission of request, remove rating/review from page (without refreshing)
+    -   [ ] Each rating/review should have a delete button if I created the rating/review
+    -   [ ] Perform a check to ensure the user is deleting their own rating/review
+    -   [ ] After clicking delete, prompt user to confirm or cancel
+    -   [ ] Upon successful submission of request, remove rating/review from page (without refreshing)
 
 # 3) Collections
 
 ## Get
 
-As a registered user, I want to be able to access my collections when I go to "My Hikes" page... - so ...
+-   As a registered user, I want to be able to access my collections when I go to "My Hikes" page...
 
--   Acceptance Criteria
+    -   so ...
+
+-   Acceptance Criteria:
     -   [ ] on the "My Hikes" page, the left side bar shows my collections, starting from the default:
         ```
         Collections [Edit]
@@ -257,7 +260,10 @@ As a registered user, I want to be able to access my collections when I go to "M
 
 ## Delete
 
--Acceptance Criteria: - [ ] when I am in the "Edit my collections" page, I can click the [delete] button right next to the name of the collection I want to delete. - [ ] If there are hikes saved under the collection, I will get an alert message making sure I want to delete it. - [ ] after clicking [delete], the collection is going without refreshing the page.
+-   Acceptance Criteria:
+    -   [ ] when I am in the "Edit my collections" page, I can click the [delete] button right next to the name of the collection I want to delete.
+    -   [ ] If there are hikes saved under the collection, I will get an alert message making sure I want to delete it.
+    -   [ ] after clicking [delete], the collection is going without refreshing the page.
 
 ## CRUD for hikes in collections
 
@@ -290,7 +296,7 @@ As a registered user, I want to be able to access my collections when I go to "M
 
 -   As a User, I want to be able to type a query in a search bar and see relevant hike results in a dropdown pop up.
     -   So that I can find hikes relevant to my interests or needs
--   As a User, when I type in a hike name, or a location, or a tag, I expect to see a list of relevant hike results in a dropdown pop up
+-   As a User, when I type in a hike name, a location, or a tag, I expect to see a list of relevant hike results in a dropdown pop up
     -   So that I can find relevant hikes via different search criteria
 -   As a User, when I click on a hike result I expect to be taken to that hike's details page
     -   So that I can view more details about the hike of interest
@@ -310,76 +316,17 @@ As a registered user, I want to be able to access my collections when I go to "M
     -   Below that message is a link that reads "Continue your search for '{query}..."
         -   When I click this link I expect to be taken to another page that shows advanced search options
 
-#TEMPLATE
+## TEMPLATE
 
-## Create
+### Create
 
-### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
+### Read
 
-### Acceptance Criteria
+### Update
 
--
--
+### Delete
 
-## Read
-
-### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
-
-### Acceptance Criteria
-
--
--
-
-## Update
-
-### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
-
-### Acceptance Criteria
-
--
--
-
-## Delete
-
-### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
-
-### Acceptance Criteria
-
--
--
-
-## Create
-
-### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
-
-### Acceptance Criteria
-
--
--
-
-## Read
-
-### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
-
-### Acceptance Criteria
-
--
--
-
-## Update
-
-### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
-
-### Acceptance Criteria
-
--
--
-
-## Delete
-
-### "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
-
-### Acceptance Criteria
-
--
--
+-   "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE)...
+    -   so that I can (INSERT REASON HERE)".
+-   Acceptance Criteria:
+    -   [] check item one
