@@ -7,7 +7,7 @@ Loyalty Free images: https://unsplash.com/
 Pexels: https://www.pexels.com/search/loyalty/
 
 
-JoinHikeTags Generator:
+JoinHikeTags  Table Data Generator:
 ```js
 let numOfHikes = 48;
 let numOfTags = 15;
