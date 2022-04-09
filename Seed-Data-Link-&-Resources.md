@@ -11,7 +11,7 @@ https://www.pexels.com/search/loyalty/
 JoinHikeTags Generator
 ```js
 let numOfHikes = 48;
-let numOfTags = 13;
+let numOfTags = 15;
 let tagArr = [];
 for (let k = 1; k <= numOfTags; k++) {
   tagArr.push(k);
