@@ -20,8 +20,8 @@ npx sequelize model:generate --name JoinHikeTag --attributes hikeId:integer,tagI
 table Users {
   id serial [pk]
   username varcharacter [not null, unique]
-  password varcharacter [not null]
   email varcharacter [not null, unique]
+  hashedPassword varcharacter [not null]
 }
 ```
 
