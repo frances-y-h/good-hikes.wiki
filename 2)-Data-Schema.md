@@ -1,5 +1,20 @@
 ![Screen Shot 2022-04-08 at 4 00 21 PM](https://user-images.githubusercontent.com/97005157/162544514-f796fa0b-e144-4f31-ada9-8a9fe1a8e560.png)
 
+```
+npx sequelize model:generate --name Tag --attributes name:string
+npx sequelize model:generate --name CityPark --attributes name:string
+npx sequelize model:generate --name State --attributes abbreviation:string,state:string
+npx sequelize model:generate --name RouteType --attributes name:string
+npx sequelize model:generate --name Difficulty --attributes level:string
+npx sequelize model:generate --name User --attributes username:string,email:string,hashedPassword:string
+npx sequelize model:generate --name Hike --attributes cityParkId:integer,stateId:integer,name:string,length:numeric,elevationChange:integer,difficultyId:integer,routeTypeId:integer,imgUrl:text
+npx sequelize model:generate --name Collection --attributes userId:integer,name:string
+npx sequelize model:generate --name Review --attributes userId:integer,hikeId:integer,rating:integer,title:string,comment:text,dateHike:dateonly
+npx sequelize model:generate --name JoinHikeCollection --attributes hikeId:integer,collectionId:integer
+npx sequelize model:generate --name JoinHikeTag --attributes hikeId:integer,tagId:integer
+```
+
+
 
 ```
 table Users {
