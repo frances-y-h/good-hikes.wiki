@@ -129,14 +129,5 @@ for (let hikeId = 1; hikeId <= numOfHikes; hikeId++){
   }
 }
 
-console.log(seed)
-
-// id serial [pk]
-// userId integer [not null]
-// hikeId integer [not null]
-// rating integer
-// title varcharacter
-// comment text
-// dateHike dateonly
-
+console.log(seed);
 ```
