@@ -10,7 +10,7 @@ npx sequelize model:generate --name Difficulty --attributes level:string
 npx sequelize model:generate --name User --attributes username:string,email:string,hashedPassword:string
 npx sequelize model:generate --name Hike --attributes cityParkId:integer,stateId:integer,name:string,length:numeric,elevationChange:integer,difficultyId:integer,routeTypeId:integer,imgUrl:text
 npx sequelize model:generate --name Collection --attributes userId:integer,name:string
-npx sequelize model:generate --name Review --attributes userId:integer,hikeId:integer,rating:integer,title:string,comment:text,dateHike:dateonly
+npx sequelize model:generate --name Review --attributes userId:integer,hikeId:integer,rating:integer,comment:text,dateHike:dateonly
 npx sequelize model:generate --name JoinHikeCollection --attributes hikeId:integer,collectionId:integer
 npx sequelize model:generate --name JoinHikeTag --attributes hikeId:integer,tagId:integer
 
