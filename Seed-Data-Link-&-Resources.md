@@ -120,7 +120,6 @@ for (let hikeId = 1; hikeId <= numOfHikes; hikeId++){
     obj.userId = randomUserID;
     obj.hikeId = hikeId;
     obj.rating = randomRating;
-    obj.title = 'Wonderful Experience';
     obj.comment = randomReview;
     obj.dateHike = new Date();
     obj.createdAt = new Date();
