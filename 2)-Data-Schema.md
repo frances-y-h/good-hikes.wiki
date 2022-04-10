@@ -1,4 +1,5 @@
-![Screen Shot 2022-04-08 at 4 00 21 PM](https://user-images.githubusercontent.com/97005157/162544514-f796fa0b-e144-4f31-ada9-8a9fe1a8e560.png)
+<img width="771" alt="Screen Shot 2022-04-09 at 8 19 05 PM" src="https://user-images.githubusercontent.com/97005157/162599963-362a70b4-aae3-4ad1-89fd-347402f2e9d0.png">
+
 
 ```
 npx sequelize model:generate --name Tag --attributes name:string
@@ -123,7 +124,6 @@ table Reviews {
   userId integer [not null]
   hikeId integer [not null]
   rating integer
-  title varcharacter
   comment text
   dateHike dateonly
 }
