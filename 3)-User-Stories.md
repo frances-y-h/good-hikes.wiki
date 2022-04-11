@@ -17,6 +17,7 @@
 -   Acceptance Criteria:
     -   [ ] Favicon has been updated from the default icon provided by the project starter.
     -   See https://www.favicon-generator.org/ for a simple favicon generator
+    -   https://favicon.io/emoji-favicons/national-park/
 
 ### Deploy for the first time
 
