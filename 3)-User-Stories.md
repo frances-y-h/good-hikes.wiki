@@ -216,8 +216,9 @@
         My custom hikes (0)
         [Button] to add collections
         ```
-    -   [ ] on the center of the screen, it shows my recently added/edit hikes, also pointing out which collections they are in
-    -   [ ] clicking on the collections, it will take me to a page with hikes saved under the collections. I can save the same hike in multiple Collection.
+    -   [ ] on the center of the screen, it shows my completed hikes in alphabetical order
+    -   [ ] clicking on the collections, it will take me to a page with hikes saved under the collections. 
+    -   [ ] I can save the same hike in multiple Collection.
 
 ## Create Collections
 
