@@ -1,6 +1,6 @@
 # Good Hikes User Stories
 
-# 0) Required User Stories:
+# 0) Required User Stories: Authentication & Setup
 
 ### Replace default README File
 
