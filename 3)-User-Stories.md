@@ -249,7 +249,7 @@
 
 ## CRUD for hikes in collections
 
-## Add a Hike to a Collection
+## Create, Update, and Delete a Hike to/from a Collection
 
 -   Acceptance Criteria:
     -   [ ] As a logged out user, when on a specific hike's page, there is a "Login" button to redirect the user to the Login page.
@@ -263,21 +263,6 @@
     -   [ ] After a successful update, a message will display "Collection Updated!"
     -   [ ] The drop-down list will close if the user clicks outside of the list.
     -   [ ] If there are any issues, an error message will display underneath the drop-down button.
-
-## Update Hikes in Collection
-
--   Acceptance Criteria:
-    -   [ ] To update the hikes in collections, I need to go to "My Hikes" page, go to the specific collection page, so you can see the hikes listed under.
-    -   [ ] In the table hikes, there is a column named "Collections", and with a [edit] button
-    -   [ ] If I click on that button, an dropdown menu that is similar to the Add dropdown menu appeared.
-    -   [ ] It is a dropdown menu with multiple check box, I check and uncheck the ones I desired, and click the [update] button on the bottom of menu.
-    -   [ ] Hikes table will update without refresh.
-
-## Delete a Hike
-
--   Acceptance Criteria:
-    -   [ ] When I am looking at the hikes table, there is an [X] button (or [delete] button) at the end of the row.
-    -   [ ] If I click on the delete button, the hike will disappear from the table without refresh.
 
 # 4) Search
 
@@ -322,17 +307,3 @@
     -   [ ] After updating my search query and clicking the search button, I expect the list of hikes to re-populate based on my updated search query
     -   [ ] When i click on a specific hike, I expect to be redirected to a profile page for that hike
 
-## TEMPLATE
-
-### Create
-
-### Read
-
-### Update
-
-### Delete
-
--   "As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE)...
-    -   so that I can (INSERT REASON HERE)".
--   Acceptance Criteria:
-    -   [] check item one
