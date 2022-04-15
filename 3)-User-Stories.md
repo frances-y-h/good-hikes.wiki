@@ -268,29 +268,24 @@
 
 ## Search Bar on Home page (Whether Signed in or Not)
 
--   As a User, I want to be able to type a query in a search bar and see relevant hike results in a dropdown pop up.
+-   As a User, I want to be able to type a query in a search bar and be redirected to the search results page.
     -   So that I can find hikes relevant to my interests or needs
--   As a User, when I type in a hike name, a location, or a tag, I expect to see a list of relevant hike results in a dropdown pop up
+-   As a User, I expect to be able to search by a hike name, location, or tag.
     -   So that I can find relevant hikes via different search criteria
 -   As a User, when I click on a hike result I expect to be taken to that hike's details page
     -   So that I can view more details about the hike of interest
--   As a User, when I want to do a more advanced search, I expect to find a link at the bottom of the results list that takes me to a search page with advanced search options
+-   As a User, when I want to do a more advanced search, I expect to be able to use filters on the search result page, to refine my search results based off my selections.
     -   So that I can better find what I am looking for
--   As a User, when my query returns no results, I expect to find a message that let's me know no results were found and a link to a more advanced search page
-
-    -   So that I can better find what I am looking for
+-   As a User, when my search returns no results, I expect to find a message saying there are no results found.
+    -   So that I know I need to try a different search
 
 -   Acceptance Criteria:
 
     -   [ ] When I'm on the home page (/) there should be a search bar in the nav bar
     -   [ ] The search bar should have greyed out placeholder text with instructions that read "Search Hikes"
-    -   When I type in a search query:
-        -   [ ] and results are found, a list of relevant results appear below the search bar
-            -   [ ] At the bottom of the list of relevant results I expect to see a link that reads "See all results for <"search query">
-                -   [ ] When I click this link I expect to be taken to another page that shows advanced search options
-        -   [ ] and no results are found, a message appears letting me know there are "No matches found"
-            -   [ ] Below that message is a link that reads "Continue your search for '{query}..."
-                -   [ ] When I click this link I expect to be taken to another page that shows advanced search options
+    -   [ ] When I type in a search query and click the search button or hit enter, I expect to be taken to the /search splash page, with the results of my search
+    -   [ ] When I click the search button or hit enter with no text entered, I expect to be taken to the /search splash page, with all hikes in the database displayed.
+
 
 ## Advanced Search Page (Whether Signed in or Not)
 
@@ -299,11 +294,15 @@
     -   so that i can find the most relevant hikes to fit my needs
 
 -   Acceptance Criteria:
-    -   [ ] Upon being redirected to this page, I expect to find a title: "Search" above a search bar, with a "search" button next to it
-    -   [ ] The search bar should be prepopulated with my initial search query from the home page
-    -   [ ] I expect to see various dropdown menus that let me toggle whether to include various types of hikes
-    -   [ ] There should be a menu for state, city, tags, and bonus (hike properties such as length, elevation change, etc)
-    -   [ ] Below the search bar and toggle menus, i expect to see a list of Hikes pre-populated based on my original search query
-    -   [ ] After updating my search query and clicking the search button, I expect the list of hikes to re-populate based on my updated search query
-    -   [ ] When i click on a specific hike, I expect to be redirected to a profile page for that hike
+    -   [ ] Upon being redirected to this page, I expect to find a title: "Advanced Search" above a search bar, with a "search" button next to it
+    -   [ ] I expect the nav bar to be hidden when on the Advanced Search page.
+    -   [ ] The search bar should be pre-populated with my initial search query from the home page
+    -   [ ] I expect to see various dropdown menus that let me toggle whether to include various types of hikes in my search results.
+    -   [ ] There should be a menu for how the results are sorted, difficult, total length, total elevation gain, route type, average rating, suitability tags, and attraction tags.
+        -   [ ] Within each toggle menu, I expect to see filter options (check boxes, radio buttons, or sliders depending on the filter).
+        -   [ ] Below the filter options, I expect to see a "Clear" button and "See Results" button
+    -   [ ] Below the search bar and toggle menus, I expect to see a list of Hikes pre-populated based on my original search query.
+    -   [ ] When I click the "Search" button or a "See Results" button, I expect the page to refresh and display the hikes of my updated search results (including any applied filters).
+    -   [ ] When I click the "Clear" button, I expect selected filters to all be removed from the current drop-down menu and set back to default values.
+    -   [ ] When I click on a specific hike, I expect to be redirected to that specific hike's page.
 
